@@ -1,3 +1,3 @@
 Testing out a GitHub wiki for this project.
 
-Go to Second Page Second_Page[Second Page].
+Go to Second Page Second-Page[Second Page].
